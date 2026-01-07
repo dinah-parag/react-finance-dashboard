@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Summary } from './components/Summary';
-import { TransactionsTable } from './components/TransactionsTable'; // <--- Importamos a tabela
+import { TransactionsTable } from './components/TransactionsTable';
+import { ExpensesChart } from './components/ExpensesChart'; // <--- Importamos o gráfico
 import { transactionsList } from './data/transactions';
 
 function App() {
@@ -15,10 +16,15 @@ function App() {
       </header>
 
       <main style={{ maxWidth: '1120px', margin: '0 auto', padding: '0 2rem' }}>
-        {/* Componente de Resumo (Cards) */}
+        {/* 1. Resumo (Cards) */}
         <Summary transactions={transactions} />
+
+        {/* 2. Gráfico de Gastos */}
+             <div style={{ display: 'grid', gap: '2rem', marginBottom: '2rem' }}>
+             <ExpensesChart transactions={transactions} />
+        </div>
         
-        {/* Componente de Tabela (Lista) */}
+        {/* 3. Tabela de Lista */}
         <TransactionsTable transactions={transactions} />
       </main>
     </div>
