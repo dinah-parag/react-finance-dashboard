@@ -1,0 +1,34 @@
+.summary-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 colunas iguais */
+  gap: 2rem;
+  margin-top: -5rem; /* Efeito visual para sobrepor o header depois */
+}
+
+.summary-card {
+  background: white;
+  padding: 1.5rem 2rem;
+  border-radius: 5px;
+  color: #5d365f;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.summary-card header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.summary-card strong {
+  display: block;
+  margin-top: 1rem;
+  font-size: 2rem;
+  font-weight: 500;
+  line-height: 3rem;
+}
+
+/* Estilo específico para o Card de Total (destaque) */
+.summary-card.highlight-background {
+  background: #7cc7ac; /* Verde */
+  color: #4c115f;
+}
