@@ -1,0 +1,34 @@
+.transactions-table {
+  width: 100%;
+  border-spacing: 0 0.5rem; /* Espaço entre as linhas */
+  margin-top: 4rem;
+}
+
+.transactions-table th {
+  color: #2c0132;
+  font-weight: 400;
+  padding: 1rem 2rem;
+  text-align: left;
+  line-height: 1.5rem;
+}
+
+.transactions-table td {
+  padding: 1rem 2rem;
+  border: 0;
+  background: white; /* Fundo branco para cada linha */
+  color: #969cb3;
+  border-radius: 0.25rem;
+}
+
+.transactions-table td:first-child {
+  color: #363f5f; /* Cor mais escura para o título */
+}
+
+/* Cores para os valores */
+.transactions-table td.deposit {
+  color: #249068; /* Verde */
+}
+
+.transactions-table td.withdraw {
+  color: #a9374a; /* Vermelho */
+}
